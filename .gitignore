@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+
+build/
+dist/
+
+*.spec.bak
+
+.pytest_cache/
+.coverage
+htmlcov/
+
+quant_rgba.png
+tmp_test.avif
+tmp_test_alpha.avif
+tmp_test.webp
